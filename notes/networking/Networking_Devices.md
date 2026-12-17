@@ -1,2 +1,3 @@
 #SWITCH
+
 Switch is a device which helps to connect multiple devices on the same network so they can communicate with each other using device's MAC address switch has something called MAC address table which stores the Information of Devices MAC address connected to it along with the port. When a switch needs to forward a data it looks Source MAC address and Destination MAC address if Switch knows the destination MC address then It forwards the data to it's corresponding port and sends data. In case of not knowing the Destination mac address it does something called UNKNOWN UNICAST where it sends the data to all port and devices connected to it and the device which has the destination MAC address replies and communicate.
